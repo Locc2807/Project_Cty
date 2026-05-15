@@ -1,0 +1,44 @@
+[
+    {
+        "chunk_number": 1,
+        "metadata": {
+            "source": "data\\Example-FAQ.txt",
+            "file_type": ".txt",
+            "chunk_id": "9a251feba11884654596bd64e37de5ac",
+            "chunk_index": 0,
+            "total_chunks": 3,
+            "doc_index": 0,
+            "chunk_length": 1285,
+            "chunk_word_count": 269
+        },
+        "content": "# FAQ CONG TY CONG NGHE ABC SOFTWARE SOLUTIONS\n\n## 1. Gioi thieu chung\n\n**1.1. Cong ty ABC Software Solutions cung cap nhung dich vu gi?**\nChung toi chuyen cung cap dich vu phat trien phan mem theo yeu cau (custom software development), phat trien ung dung web & mobile, chuyen oi so, tu van giai phap cong nghe, tich hop he thong, bao tri va nang cap phan mem. **1.2. Khach hang cua cong ty la ai?**\nKhach hang cua chung toi bao gom doanh nghiep vua va nho (SMEs), tap oan lon, startup cong nghe va cac to chuc trong nhieu linh vuc nhu tai chinh, giao duc, thuong mai ien tu, y te va san xuat. **1.3. Cong ty co nhan du an quoc te khong?**\nCo. Chung toi hop tac voi khach hang trong va ngoai nuoc, am bao quy trinh lam viec chuyen nghiep, giao tiep ro rang va tuan thu tieu chuan quoc te. ---\n\n## 2. Dich vu phat trien phan mem\n\n**2.1. Quy trinh phat trien phan mem cua cong ty nhu the nao?**\nChung toi ap dung quy trinh phat trien linh hoat (Agile/Scrum), bao gom cac buoc:\n\n* Phan tich yeu cau\n* Thiet ke he thong\n* Phat trien\n* Kiem thu (QA/QC)\n* Trien khai\n* Bao tri & ho tro\n\n**2.2. Thoi gian hoan thanh mot du an la bao lau?**\nThoi gian phu thuoc vao pham vi va o phuc tap cua du an. Sau khi phan tich yeu cau, chung toi se cung cap timeline chi tiet va cac moc ban giao cu the."
+    },
+    {
+        "chunk_number": 2,
+        "metadata": {
+            "source": "data\\Example-FAQ.txt",
+            "file_type": ".txt",
+            "chunk_id": "5e8a95f0b0487025d077347c279acc7b",
+            "chunk_index": 1,
+            "total_chunks": 3,
+            "doc_index": 0,
+            "chunk_length": 1561,
+            "chunk_word_count": 331
+        },
+        "content": "**2.3. Cong ty su dung nhung cong nghe nao?**\nChung toi su dung a dang cong nghe nhu:\n\n* Frontend: ReactJS, Angular, VueJS\n* Backend: Node.js, .NET, Java, Python\n* Mobile: Flutter, React Native, Swift, Kotlin\n* Co so du lieu: MySQL, PostgreSQL, MongoDB\n* Cloud: AWS, Azure, Google Cloud\n\n**2.4. Cong ty co cung cap dich vu bao tri sau khi ban giao khong?**\nCo. Chung toi cung cap cac goi bao tri linh hoat theo thang hoac theo nam, bao gom sua loi, cap nhat tinh nang va ho tro ky thuat. ---\n\n## 3. Chi phi & hop ong\n\n**3.1. Chi phi phat trien phan mem uoc tinh nhu the nao?**\nChi phi uoc xac inh dua tren:\n\n* Pham vi tinh nang\n* o phuc tap he thong\n* Thoi gian phat trien\n* Nguon luc tham gia\n\nChung toi cung cap bao gia minh bach va chi tiet truoc khi ky hop ong. **3.2. Hinh thuc thanh toan ra sao?**\nThanh toan theo tung giai oan (milestone) hoac theo thoa thuan trong hop ong. **3.3. Co ky NDA (thoa thuan bao mat) khong?**\nCo. Chung toi san sang ky NDA e am bao bao mat thong tin va y tuong kinh doanh cua khach hang. ---\n\n## 4. Bao mat & chat luong\n\n**4.1. Cong ty am bao bao mat du lieu nhu the nao?**\nChung toi tuan thu cac tieu chuan bao mat quoc te, ap dung ma hoa du lieu, phan quyen truy cap va kiem thu bao mat inh ky. **4.2. Lam sao e am bao chat luong san pham?**\noi ngu QA thuc hien kiem thu tu ong va kiem thu thu cong, am bao san pham hoat ong on inh truoc khi ban giao. ---\n\n## 5. Ho tro & lien he\n\n**5.1. Sau khi trien khai, khach hang co uoc ho tro khong?**\nCo. Chung toi cung cap ho tro ky thuat qua email, ien thoai hoac he thong ticket."
+    },
+    {
+        "chunk_number": 3,
+        "metadata": {
+            "source": "data\\Example-FAQ.txt",
+            "file_type": ".txt",
+            "chunk_id": "41523ec5a5e3c627e12db9a95edabdff",
+            "chunk_index": 2,
+            "total_chunks": 3,
+            "doc_index": 0,
+            "chunk_length": 391,
+            "chunk_word_count": 63
+        },
+        "content": "**5.2. Lam the nao e bat au mot du an voi cong ty?**\nKhach hang co the lien he qua:\n\n* Email: [contact@abcsoftware.vn](mailto:contact@abcsoftware.vn)\n* Hotline: 0123 456 789\n* Website: [www.abcsoftware.vn](http://www.abcsoftware.vn)\n\noi ngu tu van se phan hoi trong vong 24 gio lam viec. ---\n\n**ABC Software Solutions**\nGiai phap cong nghe - ong hanh cung su phat trien cua doanh nghiep ban."
+    }
+]

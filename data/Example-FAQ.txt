@@ -1,0 +1,92 @@
+# FAQ – CÔNG TY CÔNG NGHỆ ABC SOFTWARE SOLUTIONS
+
+## 1. Giới thiệu chung
+
+**1.1. Công ty ABC Software Solutions cung cấp những dịch vụ gì?**
+Chúng tôi chuyên cung cấp dịch vụ phát triển phần mềm theo yêu cầu (custom software development), phát triển ứng dụng web & mobile, chuyển đổi số, tư vấn giải pháp công nghệ, tích hợp hệ thống, bảo trì và nâng cấp phần mềm.
+
+**1.2. Khách hàng của công ty là ai?**
+Khách hàng của chúng tôi bao gồm doanh nghiệp vừa và nhỏ (SMEs), tập đoàn lớn, startup công nghệ và các tổ chức trong nhiều lĩnh vực như tài chính, giáo dục, thương mại điện tử, y tế và sản xuất.
+
+**1.3. Công ty có nhận dự án quốc tế không?**
+Có. Chúng tôi hợp tác với khách hàng trong và ngoài nước, đảm bảo quy trình làm việc chuyên nghiệp, giao tiếp rõ ràng và tuân thủ tiêu chuẩn quốc tế.
+
+---
+
+## 2. Dịch vụ phát triển phần mềm
+
+**2.1. Quy trình phát triển phần mềm của công ty như thế nào?**
+Chúng tôi áp dụng quy trình phát triển linh hoạt (Agile/Scrum), bao gồm các bước:
+
+* Phân tích yêu cầu
+* Thiết kế hệ thống
+* Phát triển
+* Kiểm thử (QA/QC)
+* Triển khai
+* Bảo trì & hỗ trợ
+
+**2.2. Thời gian hoàn thành một dự án là bao lâu?**
+Thời gian phụ thuộc vào phạm vi và độ phức tạp của dự án. Sau khi phân tích yêu cầu, chúng tôi sẽ cung cấp timeline chi tiết và các mốc bàn giao cụ thể.
+
+**2.3. Công ty sử dụng những công nghệ nào?**
+Chúng tôi sử dụng đa dạng công nghệ như:
+
+* Frontend: ReactJS, Angular, VueJS
+* Backend: Node.js, .NET, Java, Python
+* Mobile: Flutter, React Native, Swift, Kotlin
+* Cơ sở dữ liệu: MySQL, PostgreSQL, MongoDB
+* Cloud: AWS, Azure, Google Cloud
+
+**2.4. Công ty có cung cấp dịch vụ bảo trì sau khi bàn giao không?**
+Có. Chúng tôi cung cấp các gói bảo trì linh hoạt theo tháng hoặc theo năm, bao gồm sửa lỗi, cập nhật tính năng và hỗ trợ kỹ thuật.
+
+---
+
+## 3. Chi phí & hợp đồng
+
+**3.1. Chi phí phát triển phần mềm được tính như thế nào?**
+Chi phí được xác định dựa trên:
+
+* Phạm vi tính năng
+* Độ phức tạp hệ thống
+* Thời gian phát triển
+* Nguồn lực tham gia
+
+Chúng tôi cung cấp báo giá minh bạch và chi tiết trước khi ký hợp đồng.
+
+**3.2. Hình thức thanh toán ra sao?**
+Thanh toán theo từng giai đoạn (milestone) hoặc theo thỏa thuận trong hợp đồng.
+
+**3.3. Có ký NDA (thỏa thuận bảo mật) không?**
+Có. Chúng tôi sẵn sàng ký NDA để đảm bảo bảo mật thông tin và ý tưởng kinh doanh của khách hàng.
+
+---
+
+## 4. Bảo mật & chất lượng
+
+**4.1. Công ty đảm bảo bảo mật dữ liệu như thế nào?**
+Chúng tôi tuân thủ các tiêu chuẩn bảo mật quốc tế, áp dụng mã hóa dữ liệu, phân quyền truy cập và kiểm thử bảo mật định kỳ.
+
+**4.2. Làm sao để đảm bảo chất lượng sản phẩm?**
+Đội ngũ QA thực hiện kiểm thử tự động và kiểm thử thủ công, đảm bảo sản phẩm hoạt động ổn định trước khi bàn giao.
+
+---
+
+## 5. Hỗ trợ & liên hệ
+
+**5.1. Sau khi triển khai, khách hàng có được hỗ trợ không?**
+Có. Chúng tôi cung cấp hỗ trợ kỹ thuật qua email, điện thoại hoặc hệ thống ticket.
+
+**5.2. Làm thế nào để bắt đầu một dự án với công ty?**
+Khách hàng có thể liên hệ qua:
+
+* Email: [contact@abcsoftware.vn](mailto:contact@abcsoftware.vn)
+* Hotline: 0123 456 789
+* Website: [www.abcsoftware.vn](http://www.abcsoftware.vn)
+
+Đội ngũ tư vấn sẽ phản hồi trong vòng 24 giờ làm việc.
+
+---
+
+**ABC Software Solutions**
+Giải pháp công nghệ - Đồng hành cùng sự phát triển của doanh nghiệp bạn.

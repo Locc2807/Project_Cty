@@ -1,0 +1,26 @@
+# Core dependencies
+langchain==0.1.20
+langchain-chroma==0.1.2
+langchain-community==0.0.38
+langchain-experimental==0.0.58
+langchain-openai==0.1.7
+
+# Vector database
+chromadb==0.4.24
+
+# Document loaders
+pypdf==4.2.0
+docx2txt==0.8
+python-docx==1.1.0
+
+# Environment and configuration
+python-dotenv==1.0.1
+pydantic==2.7.1
+pydantic-settings==2.2.1
+
+# Embeddings and LLM
+openai==1.30.1
+tiktoken==0.7.0
+
+# Utilities
+typing-extensions==4.11.0
